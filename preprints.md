@@ -7,14 +7,16 @@ title: Preprints
 
 <div class="section-stack">
   <div class="card">
-    <div class="meta-label">Preprint · 2026</div>
-    <h3>Generalized JMN Naked Singularity Models</h3>
+    <div class="meta-label">Journal Article · 2026</div>
+    <h3>Generalized Joshi-Malafarina-Narayan naked singularity models</h3>
     <div class="muted">
       Jay Verma Trivedi, Pankaj S. Joshi
       <br/>
-      <a href="https://arxiv.org/abs/2603.20676">arXiv</a>
+      Physical Review D 114, 064065
+      <br/>
+      <a href="https://doi.org/10.1103/n7v4-qc7x">DOI</a>
       &nbsp;·&nbsp;
-      <a href="https://doi.org/10.48550/arXiv.2603.20676">DOI</a>
+      <a href="https://arxiv.org/abs/2603.20676">arXiv</a>
     </div>
   </div>
 
@@ -24,7 +26,7 @@ title: Preprints
     <div class="muted">
       Jay Verma Trivedi, Pankaj S. Joshi, Gopal Krishna, Peter L. Biermann
       <br/>
-      Journal of High Energy Astrophysics
+      Journal of High Energy Astrophysics 53, 100597
       <br/>
       <a href="https://doi.org/10.1016/j.jheap.2026.100597">DOI</a>
       &nbsp;·&nbsp;
@@ -55,6 +57,8 @@ title: Preprints
       Physics of the Dark Universe 40, 101215
       <br/>
       <a href="https://doi.org/10.1016/j.dark.2023.101215">DOI</a>
+      &nbsp;·&nbsp;
+      <a href="https://arxiv.org/abs/2109.11137">arXiv</a>
     </div>
   </div>
 </div>

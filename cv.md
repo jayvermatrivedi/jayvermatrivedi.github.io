@@ -35,10 +35,10 @@ title: Curriculum Vitae
 
 <div class="card">
   <ol style="margin-bottom:0;">
-    <li><b>Astrophysical Black holes: An Explanation for the Galaxy Quenching</b>, Journal of High Energy Astrophysics (2026). DOI: 10.1016/j.jheap.2026.100597</li>
+    <li><b>Generalized Joshi-Malafarina-Narayan naked singularity models</b>, Physical Review D 114, 064065 (2026). DOI: 10.1103/n7v4-qc7x</li>
+    <li><b>Astrophysical Black holes: An Explanation for the Galaxy Quenching</b>, Journal of High Energy Astrophysics 53, 100597 (2026). DOI: 10.1016/j.jheap.2026.100597</li>
     <li><b>Gravitational collapse of scalar and vector fields</b>, Physical Review D 108, 044049 (2023). DOI: 10.1103/PhysRevD.108.044049</li>
     <li><b>Lense-Thirring effect and precession of timelike geodesics in slowly rotating black hole and naked singularity spacetimes</b>, Physics of the Dark Universe 40, 101215 (2023). DOI: 10.1016/j.dark.2023.101215</li>
-    <li><b>Generalized JMN Naked Singularity Models</b>, arXiv:2603.20676 (2026). DOI: 10.48550/arXiv.2603.20676</li>
   </ol>
 </div>
 

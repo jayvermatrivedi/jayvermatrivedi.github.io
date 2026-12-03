@@ -14,6 +14,7 @@ title: Home
     </p>
     <div class="cta-row">
       <a class="btn-ghost" href="research.html">Research Program</a>
+      <a class="btn-ghost" href="{{ '/jmn/' | relative_url }}">JMN-1 Explainer</a>
       <a class="btn-ghost" href="preprints.html">Papers and Preprints</a>
       <a class="btn-ghost" href="cv.html">Curriculum Vitae</a>
       <a class="btn-ghost" href="blog.html">Writing</a>
@@ -41,6 +42,16 @@ title: Home
   </aside>
 </section>
 
+<section class="feature-jmn" aria-labelledby="jmn-feature-title">
+  <div>
+    <p class="eyebrow">Interactive explainer</p>
+    <h2 id="jmn-feature-title">JMN-1: a naked singularity born from collapse</h2>
+    <p>How the Joshi–Malafarina–Narayan spacetime forms as the equilibrium end state of gravitational collapse, step by step, with its accretion disc, shadow and role in galaxy quenching computed live in your browser.</p>
+    <a class="btn-ghost" href="{{ '/jmn/' | relative_url }}">Start the explainer →</a>
+  </div>
+  <div class="feature-meta" aria-hidden="true"></div>
+</section>
+
 <div class="section-stack">
 <section class="card">
   <h2>Research Focus</h2>
@@ -64,8 +75,8 @@ title: Home
   <div class="card">
     <h2>Selected Publications</h2>
   <ul>
-    <li><b>Generalized JMN Naked Singularity Models</b> (arXiv:2603.20676, 2026)</li>
-    <li><b>Astrophysical Black holes: An Explanation for the Galaxy Quenching</b> (JHEAp 43, 100597, 2026)</li>
+    <li><b>Generalized Joshi-Malafarina-Narayan naked singularity models</b> (Phys. Rev. D 114, 064065, 2026)</li>
+    <li><b>Astrophysical Black holes: An Explanation for the Galaxy Quenching</b> (J. High Energy Astrophys. 53, 100597, 2026)</li>
     <li><b>Gravitational collapse of scalar and vector fields</b> (Phys. Rev. D 108, 044049, 2023)</li>
     <li><b>Lense-Thirring effect and precession of timelike geodesics</b> (PDU 40, 101215, 2023)</li>
   </ul>
@@ -76,7 +87,7 @@ title: Home
     <ul class="list-compact">
       <li>Research area: general relativity, collapse physics, black-hole mimickers, and observational astrophysics.</li>
       <li>Institution: Ahmedabad University.</li>
-      <li>Recent work includes generalized JMN geometries and galaxy-quenching mechanisms.</li>
+      <li>Recent work includes generalized JMN geometries (Phys. Rev. D, 2026) and galaxy-quenching mechanisms (JHEAp, 2026).</li>
       <li>Public writing spans research explainers, technical notes, and science communication essays.</li>
     </ul>
   </div>
