@@ -120,7 +120,7 @@ function go(i, push = true) {
   $('count').textContent = `${index + 1} / ${STEPS.length}`;
   $('bar').style.width = `${100 * (index + 1) / STEPS.length}%`;
   if (push) history.replaceState(null, '', '#' + s.id);
-  document.title = `${s.title.replace(/\$[^$]*\$/g, '').replace(/<[^>]+>/g, '')} · JMN-1`;
+  document.title = `${s.title.replace(/\$[^$]*\$/g, '').replace(/<[^>]+>/g, '')} · ${document.querySelector('.brand').textContent}`;
 }
 
 function start() {

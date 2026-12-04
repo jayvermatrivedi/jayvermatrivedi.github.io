@@ -7,7 +7,7 @@ const fmt = (v, d = 3) => (Math.abs(v) >= 1e4 || (Math.abs(v) < 1e-3 && v !== 0)
 const pct = v => (100 * v).toFixed(1) + '%';
 function rng(seed = 1) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 function caption(host, text) { const d = document.createElement('div'); d.className = 'cap'; d.textContent = text; host.appendChild(d); }
-function warm(t) {
+export function warm(t) {
   t = Math.max(0, Math.min(1, t));
   const s = [[0, 0, 0, 0], [0.25, 80, 18, 8], [0.55, 196, 82, 24], [0.8, 246, 170, 82], [1, 255, 244, 222]];
   for (let i = 1; i < s.length; i++) if (t <= s[i][0]) {
@@ -16,11 +16,11 @@ function warm(t) {
   }
   return [255, 244, 222];
 }
-function stars(g, w, h, seed = 7, n = 160) {
+export function stars(g, w, h, seed = 7, n = 160) {
   const r = rng(seed);
   for (let i = 0; i < n; i++) { g.fillStyle = `rgba(255,255,255,${0.15 + 0.5 * r() * r()})`; g.fillRect(r() * w, r() * h, 1.1, 1.1); }
 }
-function glow(g, x, y, R, color = '255,214,160', a = 1) {
+export function glow(g, x, y, R, color = '255,214,160', a = 1) {
   const gr = g.createRadialGradient(x, y, 0, x, y, R);
   gr.addColorStop(0, `rgba(${color},${a})`); gr.addColorStop(0.25, `rgba(${color},${a * 0.35})`); gr.addColorStop(1, `rgba(${color},0)`);
   g.fillStyle = gr; g.beginPath(); g.arc(x, y, R, 0, TAU); g.fill();
@@ -480,7 +480,7 @@ export function spectrum(host, ctx) {
 }
 
 // ---------- shadows ----------
-function renderImage(cv, profile, { fov = 10, I0, ring = null }) {
+export function renderImage(cv, profile, { fov = 10, I0, ring = null }) {
   const { g, w, h } = cv;
   const N = 220, img = g.createImageData(N, N);
   const { b, I } = profile, db = b[1] - b[0];

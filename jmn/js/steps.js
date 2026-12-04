@@ -2,6 +2,7 @@
 // derivation (equation numbers in brackets refer to those notes).
 import * as V from './visuals.js';
 import * as P from './physics.js';
+import * as G from '../generalized/js/visuals.js';
 
 export const CHAPTERS = ['Start', 'The question', 'Equilibrium from collapse', 'The collapse', 'The derivation', 'Exploring JMN-1', 'AGN and quenching'];
 
@@ -171,7 +172,7 @@ export const STEPS = [
   { ch: 6, id: 'paper', dark: true, visual: V.galaxy,
     title: 'The paper',
     body: '<blockquote>“We propose models of Astrophysical Black holes (ABHs) without event horizons (EHs), as a more viable explanation for the long-term quenching phenomenon in galaxies.”<cite>J. Verma Trivedi, P. S. Joshi, G. Krishna, P. L. Biermann, <a href="https://doi.org/10.1016/j.jheap.2026.100597">J. High Energy Astrophys. 53, 100597 (2026)</a> · <a href="https://arxiv.org/abs/2501.00899">arXiv:2501.00899</a></cite></blockquote>' },
-  { ch: 6, id: 'next', dark: true, visual: V.hero,
-    title: 'Next: is JMN-1 realistic?',
-    body: '<p>JMN-1 starts from a perfectly uniform cloud, $\\rho = 3M_0$. A real overdensity should be smooth. The generalized JMN models test whether that matters.</p><p class="note"><a href="https://doi.org/10.1103/n7v4-qc7x">Trivedi &amp; Joshi, Phys. Rev. D 114, 064065 (2026)</a>. Code: <a href="https://github.com/jayvermatrivedi/jmn-accretion-disk">jmn-accretion-disk</a>, <a href="https://github.com/jayvermatrivedi/JMN-shadow">JMN-shadow</a>.</p>' },
+  { ch: 6, id: 'next', visual: G.bridge,
+    title: 'Is JMN-1 realistic?',
+    body: '<p>Not as it stands. Its collapse starts from a cloud of uniform density, $\\rho = 3M_0$.</p><p>AGN form from the collapse of overdense regions in the early universe. Such an overdensity should be smooth: densest at the centre, thinning towards its edge.</p><p><a class="btn primary" href="generalized/">Continue: the generalized JMN models →</a></p>' },
 ];

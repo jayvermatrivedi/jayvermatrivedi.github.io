@@ -11,6 +11,7 @@ title: Research
     <h2 id="jmn-research-title">JMN-1, step by step</h2>
     <p>From gravitational collapse to equilibrium, the full derivation, then the accretion disc, shadow and galaxy quenching, computed live in the browser.</p>
     <a class="btn-ghost" href="{{ '/jmn/' | relative_url }}">Open the explainer →</a>
+    <a class="btn-ghost" href="{{ '/jmn/generalized/' | relative_url }}">Generalized JMN →</a>
   </div>
   <div class="feature-meta" aria-hidden="true"></div>
 </section>
@@ -23,7 +24,7 @@ title: Research
       <p>Generalizes JMN naked singularity spacetimes with an inhomogeneous mass function and examines shadows and accretion spectra, finding the original JMN properties robust.</p>
       <p><b>Authors:</b> Jay Verma Trivedi, Pankaj S. Joshi</p>
       <p><b>Journal:</b> Physical Review D 114, 064065 (2026)</p>
-      <p><a href="https://doi.org/10.1103/n7v4-qc7x">Journal DOI</a> · <a href="https://arxiv.org/abs/2603.20676">arXiv</a></p>
+      <p><a href="https://doi.org/10.1103/n7v4-qc7x">Journal DOI</a> · <a href="https://arxiv.org/abs/2603.20676">arXiv</a> · <a href="{{ '/jmn/generalized/' | relative_url }}">Interactive explainer</a></p>
     </div>
   </article>
 

@@ -84,7 +84,7 @@ export function effKerr(a) {
 }
 
 // ---------- thin-disc flux and spectrum (port of spectrum.py) ----------
-function logGrid(a, b, n) {
+export function logGrid(a, b, n) {
   const la = Math.log(a), lb = Math.log(b), out = new Float64Array(n);
   for (let i = 0; i < n; i++) out[i] = Math.exp(la + (lb - la) * i / (n - 1));
   return out;
@@ -92,7 +92,7 @@ function logGrid(a, b, n) {
 
 // Novikov–Thorne flux on a grid, zero torque at grid[0]:
 // F(r) = -Ṁ/(4π sqrt(-g)) Ω'/(E-ΩL)^2 ∫_{rin}^{r} (E-ΩL) L' dr
-function discSegment(g, rin, rout, n, mdot = 1, grid = null) {
+export function discSegment(g, rin, rout, n, mdot = 1, grid = null) {
   const r = grid || logGrid(rin, rout, n);
   n = r.length;
   const F = new Float64Array(n), z1 = new Float64Array(n), dLinf = new Float64Array(n);
@@ -112,7 +112,7 @@ function discSegment(g, rin, rout, n, mdot = 1, grid = null) {
   return { r, F, z1, dLinf };
 }
 
-function segmentLuminosity(seg, x) {
+export function segmentLuminosity(seg, x) {
   // ∫ (15/π^4) dL∞ ((1+z)^4 x^4 / F) / (exp((1+z)x/F^{1/4}) - 1) (1/r) dr
   const { r, F, z1, dLinf } = seg;
   let sum = 0, prev = 0;
@@ -128,7 +128,7 @@ function segmentLuminosity(seg, x) {
   return sum;
 }
 
-const ROUT = 1e4;
+export const ROUT = 1e4;
 export function spectrumGrid(n = 90) {
   const xs = [];
   for (let i = 0; i < n; i++) xs.push(Math.pow(10, -6 + 8 * i / (n - 1)));
@@ -147,7 +147,7 @@ export function matched(M0) {
   return { Rb: s.Rb, A: r => pick(r).A(r), dA: r => pick(r).dA(r), d2A: r => pick(r).d2A(r), B: r => pick(r).B(r) };
 }
 // Grid with a node exactly at R_b, where A'' jumps
-function matchedGrid(rin, Rb, rout, n) {
+export function matchedGrid(rin, Rb, rout, n) {
   const a = logGrid(rin, Rb * (1 - 1e-12), n), b = logGrid(Rb, rout, Math.round(n / 2));
   const g = new Float64Array(a.length + b.length); g.set(a); g.set(b, a.length); return g;
 }
@@ -208,17 +208,17 @@ function gFactor(A, B, r, b, outgoing) {
   const s = outgoing ? 1 : -1;
   return 1 / (1 / A + s * k * (B / A) * Math.sqrt(Math.max((1 - A) / (A * B), 0)));
 }
-function integrand(g, r, b, outgoing) {
+export function integrand(g, r, b, outgoing) {
   const A = g.A(r), B = g.B(r);
   const k = kr(A, B, r, b);
   if (k <= 0) return 0;
   return Math.pow(gFactor(A, B, r, b, outgoing), 3) * A / (r * r) / k;
 }
 // integrate over [a,b] in log r (for ranges that start near r = 0)
-const logInt = (f, a, b, lv) => tanhSinh(s => { const r = Math.exp(s); return f(r) * r; }, Math.log(a), Math.log(b), lv);
+export const logInt = (f, a, b, lv) => tanhSinh(s => { const r = Math.exp(s); return f(r) * r; }, Math.log(a), Math.log(b), lv);
 
 // Solve r / sqrt(A(r)) = b by bisection on [lo, hi] (function increasing there)
-function turningPoint(Afun, b, lo, hi) {
+export function turningPoint(Afun, b, lo, hi) {
   const h = r => r / Math.sqrt(Afun(r)) - b;
   for (let i = 0; i < 200; i++) {
     const m = 0.5 * (lo + hi);
@@ -226,7 +226,7 @@ function turningPoint(Afun, b, lo, hi) {
   }
   return 0.5 * (lo + hi);
 }
-function outerTurningPoint(Afun, b, rph, robs) {
+export function outerTurningPoint(Afun, b, rph, robs) {
   let hi = Math.max(robs, 2 * b);
   while (hi / Math.sqrt(Afun(hi)) < b) hi *= 2;
   return turningPoint(Afun, b, rph * (1 + 1e-8), hi);

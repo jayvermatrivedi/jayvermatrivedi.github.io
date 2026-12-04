@@ -48,6 +48,7 @@ title: Home
     <h2 id="jmn-feature-title">JMN-1: a naked singularity born from collapse</h2>
     <p>How the Joshi–Malafarina–Narayan spacetime forms as the equilibrium end state of gravitational collapse, step by step, with its accretion disc, shadow and role in galaxy quenching computed live in your browser.</p>
     <a class="btn-ghost" href="{{ '/jmn/' | relative_url }}">Start the explainer →</a>
+    <a class="btn-ghost" href="{{ '/jmn/generalized/' | relative_url }}">Generalized JMN →</a>
   </div>
   <div class="feature-meta" aria-hidden="true"></div>
 </section>
